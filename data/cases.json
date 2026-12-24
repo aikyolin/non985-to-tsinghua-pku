@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-24",
+  "cases": [
+    {
+      "id": "2027-hebeu-thu-001",
+      "name": "赵江宽",
+      "identity_status": "待交叉核实",
+      "source_school": "河北工程大学（竞赛名单同名）",
+      "target_school": "清华大学",
+      "target_unit": "环境学院",
+      "admission_year": 2027,
+      "route": "推免直博（国重项目）",
+      "program": "资源与环境",
+      "admission_status": "拟录取公示",
+      "confirmed_identity": false,
+      "confirmed_admission": false,
+      "events": [
+        {
+          "date": "2024-11-11",
+          "kind": "竞赛获奖",
+          "title": "全国大学生数学建模竞赛本科组一等奖",
+          "detail": "主办方获奖名单中的河北工程大学同名参赛队员；团队获奖。与清华公示身份关联未独立核实。",
+          "source": {
+            "title": "2024高教社杯全国大学生数学建模竞赛获奖名单，第2页",
+            "url": "https://www.mcm.edu.cn/upload_cn/node/733/4rFKQqyT96ee1e63dd8d2408e56df8b2ec172125.pdf#page=2",
+            "status": "主办方原始名单已核对",
+            "retrieved_at": "2026-12-24"
+          }
+        },
+        {
+          "date": "2026-11-03",
+          "kind": "拟录取公示",
+          "title": "清华大学环境学院2027年推免直博（国重项目）",
+          "detail": "官方名单列该姓名及资源与环境专业。须经资格复审后方可录取；此前考核或录取意向的具体日期未核实。",
+          "source": {
+            "title": "清华大学环境学院拟录取公示",
+            "url": "https://www.env.tsinghua.edu.cn/qinghuadaxue2027nianhuanjingxueyuanjieshoutuijianmianshizhibosheng-guozhongxiangmu-niluqugongshimingdan.pdf#page=1",
+            "status": "官方原始公示已核对",
+            "retrieved_at": "2026-12-24"
+          }
+        },
+        {
+          "date": "2026-11-16",
+          "kind": "论文在线发表（身份待核）",
+          "title": "Journal of Hydrology",
+          "detail": "论文第一作者 Jiangkuan Zhao。出版社检索结果记载在线发布于该日；投稿、接收、正式刊期以及与升学记录身份关联未核。",
+          "source": {
+            "title": "Spatiotemporal dynamics and teleconnection associations of extreme precipitation in China at the twenty-four solar terms scale",
+            "url": "https://doi.org/10.1016/j.jhydrol.2026.136838",
+            "status": "出版者索引已核；页面直开未成功",
+            "retrieved_at": "2026-12-24"
+          }
+        }
+      ],
+      "unknowns": [
+        "九月录取时间尚无官方原件支持。",
+        "同名记录的身份关联、学生本科专业、最终录取状态未核实。",
+        "论文投稿及接收时间未核实，不推断录取是否依赖论文。"
+      ]
+    }
+  ]
+}
