@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "cases": [
     {
       "id": "2027-hebeu-thu-001",
@@ -57,6 +57,171 @@
         "九月录取时间尚无官方原件支持。",
         "同名记录的身份关联、学生本科专业、最终录取状态未核实。",
         "论文投稿及接收时间未核实，不推断录取是否依赖论文。"
+      ]
+    },
+    {
+      "id": "2015-ustb-thu-001",
+      "name": "李菲菲",
+      "identity_status": "院系履历与期刊署名交叉核实",
+      "source_school": "北京科技大学",
+      "target_school": "清华大学",
+      "target_unit": "社会科学学院科学技术与社会研究所（2015年）",
+      "admission_year": 2015,
+      "route": "推免硕士；2018年硕转博",
+      "program": "科学社会学",
+      "admission_status": "研究生入学经历已核",
+      "confirmed_identity": true,
+      "confirmed_admission": true,
+      "events": [
+        {
+          "date": "2015",
+          "kind": "本科学位",
+          "title": "北京科技大学社会学系",
+          "detail": "获法学学士。",
+          "source": {
+            "title": "清华大学科学史系2018年鉴，第65页",
+            "url": "https://www.dhs.tsinghua.edu.cn/wp-content/uploads/2020/05/Ke_Xue_Shi_Xi_Nian_Jian_2018.pdf#page=65",
+            "status": "接收院系官方年鉴正文已核",
+            "retrieved_at": "2026-12-25"
+          }
+        },
+        {
+          "date": "2015",
+          "kind": "推免入学",
+          "title": "清华大学科学社会学硕士",
+          "detail": "清华官方年鉴明确记载当年推免攻读硕士。",
+          "source": {
+            "title": "清华大学科学史系2018年鉴，第65页",
+            "url": "https://www.dhs.tsinghua.edu.cn/wp-content/uploads/2020/05/Ke_Xue_Shi_Xi_Nian_Jian_2018.pdf#page=65",
+            "status": "接收院系官方年鉴正文已核",
+            "retrieved_at": "2026-12-25"
+          }
+        },
+        {
+          "date": "2018",
+          "kind": "硕转博",
+          "title": "清华大学硕士转博士",
+          "detail": "年鉴列入2018年秋季博士生，未披露具体录取日。",
+          "source": {
+            "title": "清华大学科学史系2018年鉴，第65页",
+            "url": "https://www.dhs.tsinghua.edu.cn/wp-content/uploads/2020/05/Ke_Xue_Shi_Xi_Nian_Jian_2018.pdf#page=65",
+            "status": "接收院系官方年鉴正文已核",
+            "retrieved_at": "2026-12-25"
+          }
+        },
+        {
+          "date": "2019",
+          "kind": "期刊论文",
+          "title": "医学与哲学期刊研究",
+          "detail": "期刊官网列李菲菲为清华大学科学史系博士研究生，论文DOI 10.12014/j.issn.1002-0772.2019.06.04。",
+          "source": {
+            "title": "医学与哲学：乳腺癌女性的自我赋权何以可能",
+            "url": "https://yizhe.dmu.edu.cn/article/doi/10.12014/j.issn.1002-0772.2019.06.04?viewType=HTML",
+            "status": "期刊官网已核；作者单位、研究生身份及研究方向与年鉴相符",
+            "retrieved_at": "2026-12-25"
+          }
+        }
+      ],
+      "unknowns": [
+        "2015年推免考核、录取通知日期及本科阶段奖项未核；2019年论文是入学后的成果。"
+      ]
+    },
+    {
+      "id": "2024-xsyu-thu-001",
+      "name": "王瑞源",
+      "identity_status": "本科院校报道与同名硕士报道相符；待直接互证",
+      "source_school": "西安石油大学",
+      "target_school": "清华大学",
+      "target_unit": "深圳国际研究生院（同名硕士报道）",
+      "admission_year": 2024,
+      "route": "推免硕士",
+      "program": "资源与环境（同名硕士报道）",
+      "admission_status": "本科高校报告推免成功；最终身份待核",
+      "confirmed_identity": false,
+      "confirmed_admission": false,
+      "events": [
+        {
+          "date": "2023-10-07",
+          "kind": "推免结果报道",
+          "title": "西安石油大学2024届推免风采",
+          "detail": "官方报道为2020级石油工程本科生，已获得清华硕士推免机会。报道还记载海洋工程设计大赛国家级三等奖及两项授权实用新型专利，具体项目及日期待原始证明。",
+          "source": {
+            "title": "西安石油大学石油工程学院2024届推免研究生风采",
+            "url": "https://sygc.xsyu.edu.cn/info/1062/1494.htm",
+            "status": "本科院系官方报道已核",
+            "retrieved_at": "2026-12-25"
+          }
+        },
+        {
+          "date": "2023-12-06",
+          "kind": "推免经验分享",
+          "title": "西安石油大学优秀学子论坛",
+          "detail": "学校报道再次确认推免至清华大学的去向。",
+          "source": {
+            "title": "西安石油大学优秀学子论坛报道",
+            "url": "https://www.xsyu.edu.cn/info/1073/27307.htm",
+            "status": "本科高校官方报道已核",
+            "retrieved_at": "2026-12-25"
+          }
+        },
+        {
+          "date": "2024-12-24",
+          "kind": "研究生在读报道（身份待核）",
+          "title": "清华深圳国际研究生院",
+          "detail": "官网列同名2024级资源与环境硕士生；未明示本科院校，暂不视为直接身份互证。",
+          "source": {
+            "title": "清华大学深圳国际研究生院课程报道",
+            "url": "https://ioe.sigs.tsinghua.edu.cn/2024/1224/c4333a98438/page.psp",
+            "status": "接收院系官网同名2024级硕士报道已核",
+            "retrieved_at": "2026-12-25"
+          }
+        }
+      ],
+      "unknowns": [
+        "推免拟录取原始通知、入学直接互证以及奖项编号与日期待核。"
+      ]
+    },
+    {
+      "id": "2024-ustb-thu-001",
+      "name": "范雅萱",
+      "identity_status": "本科院系报道与同名接收公示相符；待直接互证",
+      "source_school": "北京科技大学",
+      "target_school": "清华大学",
+      "target_unit": "环境学院（同名公示）",
+      "admission_year": 2024,
+      "route": "推免直博（同名公示）",
+      "program": "资源与环境（同名公示）",
+      "admission_status": "拟录取公示；本科高校报告推免去向",
+      "confirmed_identity": false,
+      "confirmed_admission": false,
+      "events": [
+        {
+          "date": "2023-11-01",
+          "kind": "拟录取公示",
+          "title": "清华大学环境学院2024年推免直博",
+          "detail": "公示同名候选人的资源与环境拟录取记录，仍需资格复审。",
+          "source": {
+            "title": "清华大学环境学院2024年推荐免试直博生拟录取名单，第2页",
+            "url": "https://www.env.tsinghua.edu.cn/qinghuadaxue2024nianhuanjingxueyuanjieshoutuijianmianshizhiboshengniluqumingdangongshi.pdf#page=2",
+            "status": "接收院系官方原始名单已核",
+            "retrieved_at": "2026-12-25"
+          }
+        },
+        {
+          "date": "2024-03",
+          "kind": "本科院系报道",
+          "title": "北京科技大学保研经验分享会",
+          "detail": "本科院系报道2020级范雅萱保研至清华；2024年3月19日至20日活动，未列明目标院系及最终入学。",
+          "source": {
+            "title": "北京科技大学能源与环境工程学院保研经验分享会",
+            "url": "https://seee.ustb.edu.cn/xwkx/12064bb079bb48ff896c38c004be5c78.htm",
+            "status": "本科院系官网报道已核",
+            "retrieved_at": "2026-12-25"
+          }
+        }
+      ],
+      "unknowns": [
+        "尚无同时明确本科院校、清华录取专业和已入学的同一身份直接资料。获奖资料未核。"
       ]
     }
   ]
