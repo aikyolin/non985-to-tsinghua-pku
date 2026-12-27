@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "cases": [
     {
       "id": "2027-hebeu-thu-001",
@@ -44,19 +44,19 @@
           "date": "2026-11-16",
           "kind": "论文在线发表（身份待核）",
           "title": "Journal of Hydrology",
-          "detail": "论文第一作者 Jiangkuan Zhao。出版社检索结果记载在线发布于该日；投稿、接收、正式刊期以及与升学记录身份关联未核。",
+          "detail": "DOI 10.1016/j.jhydrol.2026.136838；论文第一作者 Jiangkuan Zhao；此前出版社索引显示2026-11-16上线，本次检索结果标为 Journal Pre-proof。按 Elsevier对 Journal Pre-proof 的说明（https://www.elsevier.support/sciencedirect/answer/what-are-journal-preproofs） 的定义，该稿属于接收后的非正式定稿；若该版本确为11月16日上线，则接收不晚于该日。准确接收日、投稿日及身份关联仍未知，不能认定论文在9月或11月3日前已接收。",
           "source": {
-            "title": "Spatiotemporal dynamics and teleconnection associations of extreme precipitation in China at the twenty-four solar terms scale",
-            "url": "https://doi.org/10.1016/j.jhydrol.2026.136838",
-            "status": "出版者索引已核；页面直开未成功",
-            "retrieved_at": "2026-12-24"
+            "title": "Journal of Hydrology 出版者索引（Journal Pre-proof）",
+            "url": "https://www.sciencedirect.com/science/article/pii/S0022169426019359?dgcid=rss_sd_all",
+            "status": "出版者检索摘要及术语定义已核；全文页面未打开",
+            "retrieved_at": "2026-12-27"
           }
         }
       ],
       "unknowns": [
         "九月录取时间尚无官方原件支持。",
         "同名记录的身份关联、学生本科专业、最终录取状态未核实。",
-        "论文投稿及接收时间未核实，不推断录取是否依赖论文。"
+        "确切投稿、接收及正式刊期未核；预出版状态不能证明9月或11月3日前已接收，不推断录取因果。"
       ]
     },
     {
@@ -335,6 +335,153 @@
         "正式入学日期和目前学籍待直接核实。",
         "科研论文作者与录取记录的身份仍需直接证据；不能认定该成果对2023年录取有贡献。",
         "学校提到曾参加竞赛，但没有列奖项级别，暂不录入。"
+      ]
+    },
+    {
+      "id": "2017-xidian-thu-001",
+      "name": "刘昕",
+      "identity_status": "本科院校现任教师履历与清华入学通讯互证",
+      "source_school": "西安电子科技大学",
+      "target_school": "清华大学",
+      "target_unit": "电子工程系",
+      "admission_year": 2017,
+      "route": "本科后攻读博士（具体招生方式待核）",
+      "program": "电子科学与技术",
+      "admission_status": "博士入学及毕业经历已核",
+      "confirmed_identity": true,
+      "confirmed_admission": true,
+      "events": [
+        {
+          "date": "2017-07",
+          "kind": "本科学位",
+          "title": "西安电子科技大学",
+          "detail": "2013年8月至2017年7月就读电子信息科学与技术专业，获理学学士。",
+          "source": {
+            "title": "西安电子科技大学刘昕教师主页",
+            "url": "https://faculty.xidian.edu.cn/LIUXIN/zh_CN/index.htm",
+            "status": "本科、博士教育年月及学位已核",
+            "retrieved_at": "2026-12-27"
+          }
+        },
+        {
+          "date": "2017-08",
+          "kind": "博士入学",
+          "title": "清华大学",
+          "detail": "教师履历记载2017年8月开始攻读博士学位；不能据此认定为推免。",
+          "source": {
+            "title": "西安电子科技大学刘昕教师主页",
+            "url": "https://faculty.xidian.edu.cn/LIUXIN/zh_CN/index.htm",
+            "status": "本科、博士教育年月及学位已核",
+            "retrieved_at": "2026-12-27"
+          }
+        },
+        {
+          "date": "2017-09",
+          "kind": "新生报道",
+          "title": "清华大学微波与天线研究所",
+          "detail": "2017年第3期通讯报道9月初新生见面会，列刘昕为陈文华老师指导的博士生。",
+          "source": {
+            "title": "清华大学微波与天线研究所2017年第3期通讯，第2页",
+            "url": "https://oa.ee.tsinghua.edu.cn/~liyue/paper/NS_201707-09.pdf#page=2",
+            "status": "接收研究所官方通讯已核",
+            "retrieved_at": "2026-12-27"
+          }
+        },
+        {
+          "date": "2022-06",
+          "kind": "博士学位",
+          "title": "清华大学",
+          "detail": "电子科学与技术专业，获工学博士。",
+          "source": {
+            "title": "西安电子科技大学刘昕教师主页",
+            "url": "https://faculty.xidian.edu.cn/LIUXIN/zh_CN/index.htm",
+            "status": "本科、博士教育年月及学位已核",
+            "retrieved_at": "2026-12-27"
+          }
+        }
+      ],
+      "unknowns": [
+        "具体招生方式、拟录取日期及本科获奖未核。"
+      ]
+    },
+    {
+      "id": "2025-xidian-thu-001",
+      "name": "盖乐",
+      "identity_status": "本科指导教师、清华拟录取公示及本人学术简历互证",
+      "source_school": "西安电子科技大学",
+      "target_school": "清华大学",
+      "target_unit": "网络科学与网络空间研究院",
+      "admission_year": 2025,
+      "route": "推免直博",
+      "program": "网络空间安全",
+      "admission_status": "拟录取公示与本人博士在读履历已核",
+      "confirmed_identity": true,
+      "confirmed_admission": true,
+      "events": [
+        {
+          "date": "2021",
+          "kind": "本科入学",
+          "title": "西安电子科技大学",
+          "detail": "本科网络工程专业，学业期间为2021至2025年。",
+          "source": {
+            "title": "盖乐公开学术简历",
+            "url": "https://legai325.github.io/zh/cv/",
+            "status": "本人公开学术履历；本科与博士路径与两校来源一致",
+            "retrieved_at": "2026-12-27"
+          }
+        },
+        {
+          "date": "2024-05",
+          "kind": "期刊论文",
+          "title": "Computers & Security",
+          "detail": "DOI 10.1016/j.cose.2024.103788；本人为第二作者；正式刊期2024年5月。",
+          "source": {
+            "title": "Computers & Security 出版者题录",
+            "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167404824000890",
+            "status": "作者顺序、刊期及 DOI 已核",
+            "retrieved_at": "2026-12-27"
+          }
+        },
+        {
+          "date": "2024-10-31",
+          "kind": "拟录取公示",
+          "title": "清华大学2025年推免直博",
+          "detail": "公示期2024年10月31日至11月15日，专业为网络空间安全；拟录取仍须资格复审。",
+          "source": {
+            "title": "清华大学网研院2025年推免直博拟录取公示，第1页",
+            "url": "https://www.insc.tsinghua.edu.cn/2025-33.pdf#page=1",
+            "status": "接收院系官方拟录取名单及公示期已核",
+            "retrieved_at": "2026-12-27"
+          }
+        },
+        {
+          "date": "2025",
+          "kind": "本科获奖",
+          "title": "西安电子科技大学",
+          "detail": "本科指导教师主页记载获2025年校级优秀本科毕业设计；具体公布日期未核。",
+          "source": {
+            "title": "西安电子科技大学冯鹏斌教师主页",
+            "url": "https://web.xidian.edu.cn/pbfeng/index.html",
+            "status": "本科指导教师在高校官网公开确认推免去向及毕设获奖",
+            "retrieved_at": "2026-12-27"
+          }
+        },
+        {
+          "date": "2025",
+          "kind": "博士入学",
+          "title": "清华大学网研院",
+          "detail": "本人学术简历自述自2025年起攻读博士，和导师及拟录取公示互证。",
+          "source": {
+            "title": "盖乐公开学术简历",
+            "url": "https://legai325.github.io/zh/cv/",
+            "status": "本人公开学术履历；本科与博士路径与两校来源一致",
+            "retrieved_at": "2026-12-27"
+          }
+        }
+      ],
+      "unknowns": [
+        "正式录取通知和具体入学日期未公开核实。",
+        "不将2024年论文或2025年毕业设计获奖直接视为录取原因。"
       ]
     }
   ]
