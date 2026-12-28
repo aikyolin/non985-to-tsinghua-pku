@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "cases": [
     {
       "id": "2027-hebeu-thu-001",
@@ -388,6 +388,30 @@
           }
         },
         {
+          "date": "2021",
+          "kind": "博士阶段获奖",
+          "title": "IEEE MTT-S Graduate Fellowship",
+          "detail": "IEEE MTT-S 2021年研究生奖学金，获奖项目与清华博士阶段研究及导师信息互证，不是本科或入学前奖项。",
+          "source": {
+            "title": "IEEE MTT-S Fellowship Projects（2021年项目）",
+            "url": "https://mtt.org/fellowship-projects/",
+            "status": "主办机构官方获奖项目名单及研究报告已核",
+            "retrieved_at": "2026-12-28"
+          }
+        },
+        {
+          "date": "2022-05-19",
+          "kind": "博士论文答辩",
+          "title": "清华大学",
+          "detail": "学位论文《大规模MIMO系统空域数字预失真技术研究》；导师陈文华；答辩日期与2022年6月学位履历分别记录。",
+          "source": {
+            "title": "清华大学学位论文服务系统",
+            "url": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=277721",
+            "status": "清华官方论文目录，导师、专业及答辩日期已核",
+            "retrieved_at": "2026-12-28"
+          }
+        },
+        {
           "date": "2022-06",
           "kind": "博士学位",
           "title": "清华大学",
@@ -428,6 +452,18 @@
             "url": "https://legai325.github.io/zh/cv/",
             "status": "本人公开学术履历；本科与博士路径与两校来源一致",
             "retrieved_at": "2026-12-27"
+          }
+        },
+        {
+          "date": "2023-11-13",
+          "kind": "本科获奖",
+          "title": "全国大学生数学建模竞赛",
+          "detail": "2023年度本科组全国一等奖（团队奖）；竞赛组委会名单第7页第276项与个人学术简历记载一致。名单落款11月11日，官网于11月13日公开。",
+          "source": {
+            "title": "2023高教社杯全国大学生数学建模竞赛正式获奖名单，第7页",
+            "url": "https://www.mcm.edu.cn/upload_cn/node/701/6XE4ZF5Oc3573e0779f6cd8e31d79a6e9f6fd13d.pdf#page=7",
+            "status": "竞赛组委会最终名单，姓名学校与本人公开学术简历互证",
+            "retrieved_at": "2026-12-28"
           }
         },
         {
@@ -481,7 +517,142 @@
       ],
       "unknowns": [
         "正式录取通知和具体入学日期未公开核实。",
-        "不将2024年论文或2025年毕业设计获奖直接视为录取原因。"
+        "2023年团队竞赛奖、2024年论文均早于2024年拟录取公示；2025年毕设奖在其后。不能由时间先后推断录取原因。"
+      ]
+    },
+    {
+      "id": "2012-xidian-thu-001",
+      "name": "常乐",
+      "identity_status": "西安交通大学本人教师履历与清华研究所毕业通讯互证",
+      "source_school": "西安电子科技大学",
+      "target_school": "清华大学",
+      "target_unit": "电子工程系",
+      "admission_year": 2012,
+      "route": "本科后直博（推免或其他招生方式待核）",
+      "program": "博士（电子工程系）",
+      "admission_status": "博士入学及毕业经历已核",
+      "confirmed_identity": true,
+      "confirmed_admission": true,
+      "events": [
+        {
+          "date": "2008-08",
+          "kind": "本科入学",
+          "title": "西安电子科技大学",
+          "detail": "公开学术履历记载2008年8月至2012年7月本科学习。",
+          "source": {
+            "title": "西安交通大学常乐教师主页",
+            "url": "https://gr.xjtu.edu.cn/changle/",
+            "status": "本人高校官方教育履历",
+            "retrieved_at": "2026-12-28"
+          }
+        },
+        {
+          "date": "2012-07",
+          "kind": "本科学位",
+          "title": "西安电子科技大学",
+          "detail": "教师履历列明学士学位；专业未披露。",
+          "source": {
+            "title": "西安交通大学常乐教师主页",
+            "url": "https://gr.xjtu.edu.cn/changle/",
+            "status": "本科教育年月与学位已核",
+            "retrieved_at": "2026-12-28"
+          }
+        },
+        {
+          "date": "2012-08",
+          "kind": "博士入学",
+          "title": "清华大学",
+          "detail": "教师履历记载2012年8月开始博士学习，导师张志军。具体招生方式未核。",
+          "source": {
+            "title": "西安交通大学常乐教师主页",
+            "url": "https://gr.xjtu.edu.cn/changle/",
+            "status": "博士教育年月及指导教师已核",
+            "retrieved_at": "2026-12-28"
+          }
+        },
+        {
+          "date": "2017-07",
+          "kind": "博士学位",
+          "title": "清华大学",
+          "detail": "清华微波与天线研究所2017年第3期通讯报道7月博士毕业，姓名与导师相符。",
+          "source": {
+            "title": "清华微波与天线研究所2017年第3期通讯，第2页",
+            "url": "https://oa.ee.tsinghua.edu.cn/~liyue/paper/NS_201707-09.pdf#page=2",
+            "status": "接收学校官方毕业通讯与教师履历互证",
+            "retrieved_at": "2026-12-28"
+          }
+        },
+        {
+          "date": "2017-12-30",
+          "kind": "博士阶段成果获奖",
+          "title": "中国电子教育学会优秀博士学位论文",
+          "detail": "清华研究所简报记载结果12月30日公布，博士论文获2017年度优秀博士学位论文；属于博士毕业成果，不是入学前条件。",
+          "source": {
+            "title": "清华微波与天线研究所2017年第4期简报，第2页",
+            "url": "https://oa.ee.tsinghua.edu.cn/~liyue/paper/NS_201710-12.pdf#page=2",
+            "status": "接收学校官方通讯转述获奖名单；组织者原始通知待补",
+            "retrieved_at": "2026-12-28"
+          }
+        }
+      ],
+      "unknowns": [
+        "具体招生方式、拟录取日期、入学决定日期及本科获奖未核。"
+      ]
+    },
+    {
+      "id": "2026-ustb-thu-001",
+      "name": "李紫依",
+      "identity_status": "本科院校明确报道去向；清华同名同领域公示待进一步身份关联",
+      "source_school": "北京科技大学",
+      "target_school": "清华大学",
+      "target_unit": "环境学院（同名公示）",
+      "admission_year": 2026,
+      "route": "保研（同名清华公示为推免直硕）",
+      "program": "资源与环境（同名公示）",
+      "admission_status": "本科院校报道已保研；拟录取身份关联及实际入学待核",
+      "confirmed_identity": false,
+      "confirmed_admission": false,
+      "events": [
+        {
+          "date": "2025-08-20",
+          "kind": "综合考核名单公示",
+          "title": "清华大学环境学院",
+          "detail": "2026年资源与环境直硕综合考核公示期为8月20日至9月3日，出现同名；非拟录取。",
+          "source": {
+            "title": "清华大学环境学院2026年直硕综合考核名单公示，第1页",
+            "url": "https://www.env.tsinghua.edu.cn/qinghuadaxue2026nianhuanjingxueyuantuijianmianshizhishuoshengzonghekaohemingdangongshi.pdf#page=1",
+            "status": "同名公示，尚未建立独立身份关联",
+            "retrieved_at": "2026-12-28"
+          }
+        },
+        {
+          "date": "2025-10-31",
+          "kind": "拟录取公示",
+          "title": "清华大学环境学院",
+          "detail": "2026年资源与环境直硕拟录取名单出现同名，公示期10月31日至11月13日。",
+          "source": {
+            "title": "清华大学2026年环境学院接收推荐免试直硕生拟录取名单公示，第1页",
+            "url": "https://www.env.tsinghua.edu.cn/qinghuadaxue2026nianhuanjingxueyuanjieshoutuijianmianshizhishuoshengniluqumingdangongshi.pdf#page=1",
+            "status": "官方拟录取名单同名，不能单独确认入学",
+            "retrieved_at": "2026-12-28"
+          }
+        },
+        {
+          "date": "2026-04-05",
+          "kind": "本科院校升学报道",
+          "title": "北京科技大学",
+          "detail": "官方报道环境工程与环境科学保研专场中李紫依已保研至清华大学。",
+          "source": {
+            "title": "北京科技大学新闻网：能源与环境工程学院举办保研经验分享会",
+            "url": "https://news.ustb.edu.cn/info/1103/74517.htm",
+            "status": "本科院校官方报道，明确清华去向，未单独列接收院系",
+            "retrieved_at": "2026-12-28"
+          }
+        }
+      ],
+      "unknowns": [
+        "接收学校公示与北科大报道姓名及领域一致，但缺明确本科院校字段或本人履历，暂不判同一人。",
+        "正式录取及实际入学、本科获奖和论文时间未核。"
       ]
     }
   ]
