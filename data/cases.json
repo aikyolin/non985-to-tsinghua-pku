@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "cases": [
     {
       "id": "2027-hebeu-thu-001",
@@ -653,6 +653,62 @@
       "unknowns": [
         "接收学校公示与北科大报道姓名及领域一致，但缺明确本科院校字段或本人履历，暂不判同一人。",
         "正式录取及实际入学、本科获奖和论文时间未核。"
+      ]
+    },
+    {
+      "id": "2027-usst-pku-001",
+      "name": "余诺栖",
+      "identity_status": "本科院校公开升学报道与北大同名同院系同领域拟录取公示交叉吻合",
+      "source_school": "上海理工大学",
+      "target_school": "北京大学",
+      "target_unit": "物理学院",
+      "admission_year": 2027,
+      "route": "推荐免试硕士",
+      "program": "电子信息",
+      "admission_status": "接收院校拟录取公示与本科院校报道相互支持，实际入学未核",
+      "confirmed_identity": true,
+      "confirmed_admission": false,
+      "events": [
+        {
+          "date": "2025-01-03",
+          "kind": "论文投稿",
+          "title": "《光学仪器》",
+          "detail": "期刊官网显示同名第三作者、单位上海理工大学光电信息与计算机工程学院，论文 DOI 10.3969/j.issn.1005-5630.202501030003。此日期仅为投稿日期，非发表日。",
+          "source": {
+            "title": "《光学仪器》原始论文索引",
+            "url": "https://joi.usst.edu.cn/ch/reader/view_abstract.aspx?file_no=202501030003&flag=1&journal_id=gxyq",
+            "status": "期刊官方索引；同名同校学术成果",
+            "retrieved_at": "2026-12-29"
+          }
+        },
+        {
+          "date": "2026-10-20",
+          "kind": "拟录取公示",
+          "title": "北京大学2027年推免硕士公示",
+          "detail": "物理学院电子信息专业出现同名拟录取记录；非正式入学。",
+          "source": {
+            "title": "北京大学招生网2027年拟录取推荐免试硕士名单，第4页",
+            "url": "https://admission.pku.edu.cn/docs/20261020165327499114.pdf#page=4",
+            "status": "官方拟录取公示",
+            "retrieved_at": "2026-12-29"
+          }
+        },
+        {
+          "date": "2026-11-12",
+          "kind": "本科院校升学报道",
+          "title": "上海理工大学管理学院保研经验分享会",
+          "detail": "报道明确该同学保研至北京大学物理学院电子信息方向；报道发布于11月13日。",
+          "source": {
+            "title": "上海理工大学管理学院官方报道",
+            "url": "https://bs.usst.edu.cn/2026/1113/c14279a374825/page.htm",
+            "status": "本科院校官方报道",
+            "retrieved_at": "2026-12-29"
+          }
+        }
+      ],
+      "unknowns": [
+        "论文接受、上线及刊期未核，不将投稿视为已发表成果。",
+        "录取公示不是正式录取或实际入学；不能据上述学术成果推断录取因果。"
       ]
     }
   ]
