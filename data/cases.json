@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "cases": [
     {
       "id": "2027-hebeu-thu-001",
@@ -709,6 +709,62 @@
       "unknowns": [
         "论文接受、上线及刊期未核，不将投稿视为已发表成果。",
         "录取公示不是正式录取或实际入学；不能据上述学术成果推断录取因果。"
+      ]
+    },
+    {
+      "id": "2026-swufe-pku-001",
+      "name": "韩璐帆",
+      "identity_status": "本科院校明确报道北大汇丰商学院去向，与接收院系金融复试及拟录取公示同名交叉吻合",
+      "source_school": "西南财经大学",
+      "target_school": "北京大学",
+      "target_unit": "汇丰商学院（深圳研究生院）",
+      "admission_year": 2026,
+      "route": "推荐免试硕士",
+      "program": "金融",
+      "admission_status": "本科院校官方报道与接收院校拟录取公示相互支持，实际入学未核",
+      "confirmed_identity": true,
+      "confirmed_admission": false,
+      "events": [
+        {
+          "date": "2022",
+          "kind": "本科入学",
+          "title": "西南财经大学",
+          "detail": "统计与数据科学学院官方报道为2022级数据科学与大数据技术专业。",
+          "source": {
+            "title": "西南财经大学统计与数据科学学院朋辈交流报道",
+            "url": "https://stat.swufe.edu.cn/info/2301/31341.htm",
+            "status": "本科院校官方报道",
+            "retrieved_at": "2026-12-30"
+          }
+        },
+        {
+          "date": "2025-10-20",
+          "kind": "拟录取公示",
+          "title": "北京大学2026年推免硕士",
+          "detail": "深圳研究生院金融专业拟录取公示出现同名；汇丰商学院2026年接收推免复试名单亦为同名金融硕士。",
+          "source": {
+            "title": "北京大学2026年拟录取推荐免试研究生公示名单（硕士），第42页",
+            "url": "https://admission.pku.edu.cn/docs/20251020170521359415.pdf#page=42",
+            "status": "官方拟录取公示，和本科院校所述去向吻合",
+            "retrieved_at": "2026-12-30"
+          }
+        },
+        {
+          "date": "2026-04-14",
+          "kind": "本科院校升学报道",
+          "title": "西南财经大学",
+          "detail": "参加本校保研经验交流，4月16日报道明确已保研至北京大学汇丰商学院。",
+          "source": {
+            "title": "西南财经大学统计与数据科学学院2026年4月16日报道",
+            "url": "https://stat.swufe.edu.cn/info/2301/31341.htm",
+            "status": "本科院校官方报道，明确专业和接收院系",
+            "retrieved_at": "2026-12-30"
+          }
+        }
+      ],
+      "unknowns": [
+        "汇丰商学院复试名单用于同名交叉核验，官方链接 https://www.phbs.pku.edu.cn/file/fushimingdan.pdf#page=5；复试与拟录取均非正式入学。",
+        "未核录取决定具体日期、实际入学、本科奖项和科研成果；不推断录取原因。"
       ]
     }
   ]
