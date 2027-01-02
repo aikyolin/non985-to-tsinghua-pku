@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "cases": [
     {
       "id": "2027-hebeu-thu-001",
@@ -969,6 +969,98 @@
       "unknowns": [
         "接收院校公示不等于正式入学；未核验实际学籍。",
         "奖项原始官方名单与具体获奖日期待核，不推断录取因果。"
+      ]
+    },
+    {
+      "id": "2011-hfut-thu-001",
+      "name": "刘霞",
+      "identity_status": "高校官方教师教育履历与清华学位论文及校友报道互证",
+      "source_school": "合肥工业大学",
+      "target_school": "清华大学",
+      "target_unit": "微纳电子系",
+      "admission_year": 2011,
+      "route": "推免直博",
+      "program": "电子科学与技术",
+      "admission_status": "博士入学与学位履历已核",
+      "confirmed_identity": true,
+      "confirmed_admission": true,
+      "events": [
+        {
+          "date": "2011-06",
+          "kind": "本科学位",
+          "title": "合肥工业大学",
+          "detail": "2007年9月至2011年6月就读电子科学与技术，获工学学士；高校履历明确为免试保送清华读博。",
+          "source": {
+            "title": "北京理工大学刘霞教师主页",
+            "url": "https://ice.bit.edu.cn/szdw/jsfc/xhytxclyjs_b639f602f360408e8603d774ec772a67/zg_b639f602f360408e8603d774ec772a67/19f22ab19fcb491b8242a63ecc9f0bfe.htm",
+            "status": "现任高校官方教育及职业履历已核",
+            "retrieved_at": "2027-01-02"
+          }
+        },
+        {
+          "date": "2011-09",
+          "kind": "博士入学",
+          "title": "清华大学",
+          "detail": "公开履历列博士学习开始年月为2011年9月。",
+          "source": {
+            "title": "北京理工大学刘霞教师主页",
+            "url": "https://ice.bit.edu.cn/szdw/jsfc/xhytxclyjs_b639f602f360408e8603d774ec772a67/zg_b639f602f360408e8603d774ec772a67/19f22ab19fcb491b8242a63ecc9f0bfe.htm",
+            "status": "现任高校官方教育及职业履历已核",
+            "retrieved_at": "2027-01-02"
+          }
+        },
+        {
+          "date": "2012-09",
+          "kind": "联合培养",
+          "title": "加州大学伯克利分校",
+          "detail": "2012年9月至2013年10月博士联合培养，机械工程方向；非另一个博士学位。",
+          "source": {
+            "title": "北京理工大学刘霞教师主页",
+            "url": "https://ice.bit.edu.cn/szdw/jsfc/xhytxclyjs_b639f602f360408e8603d774ec772a67/zg_b639f602f360408e8603d774ec772a67/19f22ab19fcb491b8242a63ecc9f0bfe.htm",
+            "status": "现任高校官方教育及职业履历已核",
+            "retrieved_at": "2027-01-02"
+          }
+        },
+        {
+          "date": "2017-02-21",
+          "kind": "博士阶段科研成果报道",
+          "title": "ACS Nano",
+          "detail": "清华官方新闻列微纳电子系博士生刘霞为研究论文第一作者，DOI 10.1021/acsnano.6b07961；该新闻日期不是论文在线发布日期。",
+          "source": {
+            "title": "清华大学微电子所研究成果报道",
+            "url": "https://www.tsinghua.edu.cn/info/1175/19918.htm",
+            "status": "校方报道、作者身份及论文链接已核",
+            "retrieved_at": "2027-01-02"
+          }
+        },
+        {
+          "date": "2017-05-28",
+          "kind": "博士论文答辩",
+          "title": "清华大学",
+          "detail": "官方论文目录《心肌细胞驱动的能量收集器及超高压电性纳米纤维研究》，专业电子科学与技术，培养单位微纳电子系。",
+          "source": {
+            "title": "清华大学学位论文服务系统",
+            "url": "https://newetds.lib.tsinghua.edu.cn/qh/paper/summary?dbCode=ETDQH&sysId=242561",
+            "status": "官方论文目录、学科和答辩日期已核",
+            "retrieved_at": "2027-01-02"
+          }
+        },
+        {
+          "date": "2017-06",
+          "kind": "博士学位",
+          "title": "清华大学",
+          "detail": "官方教师履历列博士学位及优秀博士论文一等奖；奖项具体认定日期及原始名册未独立核实。",
+          "source": {
+            "title": "北京理工大学刘霞教师主页",
+            "url": "https://ice.bit.edu.cn/szdw/jsfc/xhytxclyjs_b639f602f360408e8603d774ec772a67/zg_b639f602f360408e8603d774ec772a67/19f22ab19fcb491b8242a63ecc9f0bfe.htm",
+            "status": "现任高校官方教育及职业履历已核",
+            "retrieved_at": "2027-01-02"
+          }
+        }
+      ],
+      "unknowns": [
+        "本科期间的奖项与具体拟录取、公示或录取通知日期尚未核实。",
+        "博士阶段的科研成果及论文荣誉均不可用来推断2011年推免因果。"
       ]
     }
   ]
